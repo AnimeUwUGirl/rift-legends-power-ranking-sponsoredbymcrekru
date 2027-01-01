@@ -1,0 +1,5 @@
+.openai/hosting.json
+dist/
+node_modules/
+.env
+.env.*
